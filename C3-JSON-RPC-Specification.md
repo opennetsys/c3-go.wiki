@@ -99,7 +99,7 @@ Error codes:
 
 - `c3_block` // return block by number 
 - `c3_headBlockNumber` // return latest block number
-- `c3_ImageStateBlocks` // return state blocks for image
+- `c3_imageStateBlocks` // return state blocks for image
 - `c3_nodePeerCount` // return peer count of node
 - `c3_nodePeerList` // return peer list of node
 - `c3_nodeImageList` // return images in node's registry
