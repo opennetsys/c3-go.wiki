@@ -13,13 +13,13 @@ invokeMethod
 }
 ```
 
-forkContainer
+forkImage
 
 ```json
 {
   "jsonrpc": "2.0",
   "id": 1,
-  "method": "c3_forkContainer",
+  "method": "c3_forkImage",
   "params": [
      "{imageHash}",
      "{stateBlockNumber}"
