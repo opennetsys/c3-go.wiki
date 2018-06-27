@@ -1,4 +1,5 @@
-invokeMethod
+# JSON RPC Spec
+## Invoke Method
 
 ```json
 {
@@ -13,7 +14,7 @@ invokeMethod
 }
 ```
 
-forkImage
+## Fork Image
 
 ```json
 {
@@ -24,5 +25,14 @@ forkImage
      "{imageHash}",
      "{stateBlockNumber}"
   ]
+}
+```
+
+## Response Object
+```json
+{
+  "jsonrpc": "2.0",
+  "id": "1",
+  [error|result]
 }
 ```
