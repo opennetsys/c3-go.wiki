@@ -36,3 +36,8 @@
   [error|result]
 }
 ```
+
+## Result Object
+* This member is REQUIRED on success.
+* This member MUST NOT exist if there was an error invoking the method.
+* The value of this member is determined by the method invoked on the Server.
