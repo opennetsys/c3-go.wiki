@@ -102,3 +102,6 @@ Error codes:
 - `c3_ImageStateBlocks`
 - `c3_nodePeerCount`
 - `c3_nodeImageList`
+- `c3_nodeInfo`
+- `c3_accountBalance`
+- `c3_subscribeEvents`
