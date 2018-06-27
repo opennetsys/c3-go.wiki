@@ -1,4 +1,7 @@
-# JSON RPC Spec
+# JSON-RPC Spec
+
+> List of supported C3 JSON RPC Specification methods
+
 ## Invoke Method
 
 ```json
