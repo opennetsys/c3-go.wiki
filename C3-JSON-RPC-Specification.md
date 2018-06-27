@@ -1,4 +1,4 @@
-# JSON-RPC Spec
+# JSON-RPC Specification
 
 > List of supported C3 JSON RPC Specification methods
 
