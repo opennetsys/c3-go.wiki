@@ -72,7 +72,7 @@ Example error response
 ### Error Object
 * This member is REQUIRED on error.
 * This member MUST NOT exist if there was no error triggered during invocation.
-* The value for this member MUST be an Object as defined in section 5.1.
+* The value for this member MUST be an Object as defined below
 
 Error codes:
 
