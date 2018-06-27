@@ -1,4 +1,4 @@
-# JSON-RPC Specification
+# C3 JSON-RPC Specification
 
 > List of supported C3 JSON RPC Specification methods
 
@@ -55,6 +55,31 @@ Example error response
 }
 ```
 
+## TODO
+
+- `c3_block` // return block by number 
+- `c3_headBlockNumber` // return latest block number
+- `c3_imageStateBlocks` // return state blocks for image
+- `c3_nodePeerCount` // return peer count of node
+- `c3_nodePeerList` // return peer list of node
+- `c3_nodeImageList` // return images in node's registry
+- `c3_nodeInfo` // return info about the node
+- `c3_accountBalance` // return account balance
+- `c3_subscribeEvents` // subscribe to events 
+
+# Generic JSON RPC Spec
+# Request Object
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "method name string",
+  "params": [
+     ...
+  ]
+}
+```
+
 ## Response Object
 ```json
 {
@@ -94,15 +119,3 @@ Error codes:
   }
 }
 ```
-
-## TODO
-
-- `c3_block` // return block by number 
-- `c3_headBlockNumber` // return latest block number
-- `c3_imageStateBlocks` // return state blocks for image
-- `c3_nodePeerCount` // return peer count of node
-- `c3_nodePeerList` // return peer list of node
-- `c3_nodeImageList` // return images in node's registry
-- `c3_nodeInfo` // return info about the node
-- `c3_accountBalance` // return account balance
-- `c3_subscribeEvents` // subscribe to events 
