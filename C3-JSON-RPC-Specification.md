@@ -97,11 +97,12 @@ Error codes:
 
 ## TODO
 
-- `c3_block`
-- `c3_headBlockNumber`
-- `c3_ImageStateBlocks`
-- `c3_nodePeerCount`
-- `c3_nodeImageList`
-- `c3_nodeInfo`
-- `c3_accountBalance`
-- `c3_subscribeEvents`
+- `c3_block` // return block by number 
+- `c3_headBlockNumber` // return latest block number
+- `c3_ImageStateBlocks` // return state blocks for image
+- `c3_nodePeerCount` // return peer count of node
+- `c3_nodePeerList` // return peer list of node
+- `c3_nodeImageList` // return images in node's registry
+- `c3_nodeInfo` // return info about the node
+- `c3_accountBalance` // return account balance
+- `c3_subscribeEvents` // subscribe to events 
