@@ -75,6 +75,7 @@ Example error response
 * The value for this member MUST be an Object as defined in section 5.1.
 
 Error codes:
+
 | code | message | meaning |
 |:----:||:----:||:----:|
 | -32700 | Parse error | Invalid JSON was received by the server. An error occurred on the server while parsing the JSON text. |
