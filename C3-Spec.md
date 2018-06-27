@@ -14,6 +14,30 @@
 }
 ```
 
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "123"
+}
+```
+
+Example error response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "error": {
+     "code": "4002",
+     "message": "invalid arguments",
+     "data": ""
+  }
+}
+```
+
 ## Fork Image
 
 ```json
