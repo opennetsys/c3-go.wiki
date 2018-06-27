@@ -97,8 +97,8 @@ Error codes:
 
 ## TODO
 
-`c3_block`
-`c3_headBlockNumber`
-`c3_ImageStateBlocks`
-`c3_nodePeerCount`
-`c3_nodeImageList`
+- `c3_block`
+- `c3_headBlockNumber`
+- `c3_ImageStateBlocks`
+- `c3_nodePeerCount`
+- `c3_nodeImageList`
