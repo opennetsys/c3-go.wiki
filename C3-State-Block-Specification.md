@@ -5,7 +5,7 @@ State blocks are blocks associated with an image hash. The corresponding "chain 
 ```javascript
 {
   "blockNumber": 0, // blocks are zero-indexed
-  "blockTime": "2006-01-02T15:04:05Z07:00", // RFC3339
+  "blockTime": 1530210797, // unix timestamp
   "txsHash": "{hash}", // merkle tree root of the transactions applied to current state (Sn)
   "prevDiffHash": "{hash"}, // hash of the diff of Sn to the previous state (Sn-1)
   "genesisDiffHash": "{hash}", // hash of the diff of Sn to the genesis state (S0)
