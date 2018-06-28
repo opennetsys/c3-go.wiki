@@ -2,7 +2,7 @@
 
 > List of supported C3 JSON RPC Specification methods
 
-## Deploy
+## Deploy Image
 
 ```json
 {
@@ -12,6 +12,16 @@
   "params": [
      "{imageHash}"
   ]
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "ok"
 }
 ```
 
