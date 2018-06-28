@@ -22,7 +22,7 @@ deployed 5b2c19808f6c6e51f32525cbcf34f78f04966cb746aa26698da8dd24e60fc33f
 Ping image (to know that it exists)
 
 ```bash
-$ c3 ping 5b2c19808f6c6e51f32525cbcf34f78f04966cb746aa26698da8dd24e60fc33f
+$ c3 ping -i 5b2c19808f6c6e51f32525cbcf34f78f04966cb746aa26698da8dd24e60fc33f
 pong
 ```
 
@@ -36,6 +36,6 @@ $ curl -X POST https://gw.c3labs.io -d '{"method": "c3_ping", "id": 1, "jsonrpc"
 Invoke method
 
 ```bash
-$ c3 invokeMethod "foo"
+$ c3 invokeMethod -i 5b2c19808f6c6e51f32525cbcf34f78f04966cb746aa26698da8dd24e60fc33f -m myMethod -p "foo"
 bar
 ```
