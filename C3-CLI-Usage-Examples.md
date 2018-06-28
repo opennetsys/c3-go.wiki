@@ -4,12 +4,21 @@ Install CLI
 go get github.com/c3systems/c3
 ```
 
-Load account 
+Importing keystore
 
 ```bash
 $ c3 import account keystore.json
-imported
+> enter password to decrypt: ******
+imported key pair
 ```
+
+Importing private key
+
+```bash
+$ c3 import account --private-key privatekey.txt
+imported key pair
+```
+
 
 Deploy image
 
