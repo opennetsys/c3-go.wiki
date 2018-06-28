@@ -1,8 +1,4 @@
 Welcome to the c3 wiki!
 
-<div style="text-align:center;"><img align="center" src ="https://c3labs.io/images/c3-logo-cube.png" /></div>
-<div style="text-align:center;"><img align="center" src ="https://c3labs.io/images/c3-labs-text.png" /></div>
-
-
-![logo](https://c3labs.io/images/c3-logo-cube.png)
-![C3 Labs](https://c3labs.io/images/c3-labs-text.png)
+<p align="center"><img src="https://c3labs.io/images/c3-logo-cube.png" alt="logo" /></div>
+<p align="center"><img src="https://c3labs.io/images/c3-labs-text.png" alt="C3 Labs" /></div>
