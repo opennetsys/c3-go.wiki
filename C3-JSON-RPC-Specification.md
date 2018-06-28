@@ -304,7 +304,9 @@ Example success response
 }
 ```
 
-## Ping (to see that image exists)
+## Ping 
+
+> to see that image exists
 
 ```json
 {
