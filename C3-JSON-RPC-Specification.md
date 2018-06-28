@@ -93,7 +93,7 @@ Example success response
   "jsonrpc": "2.0",
   "id": 1,
   "result": {
-    {block}
+    "{block}"
   }
 }
 ```
@@ -117,7 +117,7 @@ Example success response
   "jsonrpc": "2.0",
   "id": 1,
   "result": {
-    {stateBlock}
+    "{stateBlock}"
   }
 }
 ```
@@ -142,7 +142,7 @@ Example success response
 ```
 
 ## Fetch State Blocks For Image
-```json
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
@@ -162,8 +162,8 @@ Example success response
   "jsonrpc": "2.0",
   "id": 1,
   "result": [
-    {stateBlock},
-    {stateBlock},
+    "{stateBlock}",
+    "{stateBlock}",
     ...
   ]
 }
@@ -212,7 +212,7 @@ Example success response
 ```
 
 ## List Node Images
-```json
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
@@ -249,7 +249,7 @@ Example success response
 
 Example success response
 
-```json
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
@@ -291,7 +291,7 @@ Example success response
 
 Example success response
 
-```json
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
@@ -347,7 +347,7 @@ Example success response
 {
   "jsonrpc": "2.0",
   "id": "1",
-  [error|result]
+  "{error||result}"
 }
 ```
 
@@ -372,7 +372,7 @@ Error codes:
  -32603 | Internal error | Internal JSON-RPC error. |
  -32000 to -32099 | Server error | Reserved for implementation-defined server-errors. 
 
-```json
+```javascript
 {
   "code": -32700,
   "message": "a string message",
