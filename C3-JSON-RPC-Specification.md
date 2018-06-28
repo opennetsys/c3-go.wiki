@@ -27,20 +27,6 @@ Example success response
 }
 ```
 
-Example error response
-
-```json
-{
-  "jsonrpc": "2.0",
-  "id": 1,
-  "error": {
-     "code": "4002",
-     "message": "invalid arguments",
-     "data": ""
-  }
-}
-```
-
 ## Fork Image
 
 ```json
@@ -55,17 +41,245 @@ Example error response
 }
 ```
 
-## TODO
+Example success response
 
-- `c3_block` // return block by number 
-- `c3_headBlockNumber` // return latest block number
-- `c3_imageStateBlocks` // return state blocks for image
-- `c3_nodePeerCount` // return peer count of node
-- `c3_nodePeerList` // return peer list of node
-- `c3_nodeImageList` // return images in node's registry
-- `c3_nodeInfo` // return info about the node
-- `c3_accountBalance` // return account balance
-- `c3_subscribeEvents` // subscribe to events 
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "{imageHash}"
+}
+```
+
+## Fetch Block
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_fetchBlock",
+  "params": [
+     "{blockNumber}"
+  ]
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    {block}
+  }
+}
+```
+
+## Fetch State Block
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_fetchStateBlock",
+  "params": [
+     "{stateBlockNumber}"
+  ]
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    {stateBlock}
+  }
+}
+```
+
+## Head Block Number
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_headBlockNumber"
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": 30
+}
+```
+
+## Fetch State Blocks For Image
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_listStateBlocks",
+  "params": [
+     "{imageHash}",
+     "{skip}", // optional number of blocks to skip
+     "{limit}" // optional number of blocks to limit in response
+  ]
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+    {stateBlock},
+    {stateBlock},
+    ...
+  ]
+}
+```
+
+## Node Peer Count
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_nodePeerCount"
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": 4
+}
+```
+
+## List Node Peers
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_listNodePeers"
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+    "{nodePeerIPAddr"},
+    "{nodePeerIPAddr"},
+    ...
+  ]
+}
+```
+
+## List Node Images
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_listNodeImages",
+  "params": [
+     "{skip}", // optional number of hashes to skip
+     "{limit}" // optional number of hashes to limit in response
+  ]
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+    "{imageHash"},
+    "{imageHash"},
+    ...
+  ]
+}
+```
+
+## Node Info
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_nodeInfo"
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "{nodeInfo}" // TBD
+  }
+}
+```
+
+## Account Balance
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_accountBalance",
+  "params": "{publicAddress}"
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "1000000000000000000"
+}
+```
+
+## Subscribe to Events
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_subscribeEvents",
+  "params": "{eventID}"
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "{eventID}",
+    "data": {
+      ... // event specific
+    }
+  }
+}
+```
 
 # Generic JSON RPC Spec
 # Request Object
