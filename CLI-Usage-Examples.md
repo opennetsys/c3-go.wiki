@@ -1,3 +1,9 @@
+Install CLI
+
+```bash
+go get github.com/c3systems/c3
+```
+
 Load account 
 
 ```bash
