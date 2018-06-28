@@ -10,5 +10,6 @@ State blocks are blocks associated with an image hash. The corresponding "chain 
   "prevDiffHash": "{hash"}, // hash of the diff of the current sate to S<sub>N-1</sub>
   "genesisDiffHash": "{hash}", // hash of the diff of the current sate to S<sub>0</sub>
   "checkSum": "{hash}", // hash of the current state (S<sub>N</sub>)
+  "nonce": 42 // random integer to satisfy the difficulty
 }
 ```
