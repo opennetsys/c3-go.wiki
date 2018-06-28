@@ -157,14 +157,14 @@ Example success response
 
 Example success response
 
-```json
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
   "result": [
     "{stateBlock}",
     "{stateBlock}",
-    ...
+    // ...
   ]
 }
 ```
@@ -199,14 +199,14 @@ Example success response
 
 Example success response
 
-```json
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
   "result": [
-    "{nodePeerIPAddr"},
-    "{nodePeerIPAddr"},
-    ...
+    "{nodePeerIPAddr}",
+    "{nodePeerIPAddr}",
+    // ...
   ]
 }
 ```
@@ -226,14 +226,14 @@ Example success response
 
 Example success response
 
-```json
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
   "result": [
-    "{imageHash"},
-    "{imageHash"},
-    ...
+    "{imageHash}",
+    "{imageHash}",
+    // ...
   ]
 }
 ```
@@ -298,7 +298,7 @@ Example success response
   "result": {
     "{eventID}",
     "data": {
-      ... // event specific
+      // event specific
     }
   }
 }
@@ -331,13 +331,13 @@ Example success response
 
 # Generic JSON RPC Spec
 ## Request Object
-```json
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
   "method": "method name string",
   "params": [
-     ...
+     // ...
   ]
 }
 ```
@@ -377,7 +377,7 @@ Error codes:
   "code": -32700,
   "message": "a string message",
   "data": {
-    ...
+    // ...
   }
 }
 ```
