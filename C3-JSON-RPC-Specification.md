@@ -304,6 +304,29 @@ Example success response
 }
 ```
 
+## Ping (to see that image exists)
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_ping",
+  "params": [
+    "{imageHash}"
+  ]
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "pong"
+}
+```
+
 # Generic JSON RPC Spec
 ## Request Object
 ```json
