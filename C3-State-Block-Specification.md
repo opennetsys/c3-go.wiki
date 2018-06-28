@@ -2,7 +2,7 @@ State blocks are blocks associated with an image hash. The corresponding "chain 
 
 ## State Block
 
-```json
+```javascript
 {
   "blockNumber": 0, // blocks are zero-indexed
   "blockTime": "2006-01-02T15:04:05Z07:00", // RFC3339
