@@ -26,9 +26,16 @@ $ c3 ping 5b2c19808f6c6e51f32525cbcf34f78f04966cb746aa26698da8dd24e60fc33f
 pong
 ```
 
-Using cURL
+Ping using cURL
 
 ```bash
 $ curl -X POST https://gw.c3labs.io -d '{"method": "c3_ping": "args": ["5b2c19808f6c6e51f32525cbcf34f78f04966cb746aa26698da8dd24e60fc33f"]}'
 pong
+```
+
+Invoke method
+
+```bash
+$ c3 invokeMethod "foo"
+bar
 ```
