@@ -66,7 +66,7 @@ function (s Service) Props() Props {
 Tests should be categorized into one of three types:
 1. Unit
 2. Integration
-3. End-to-end
+3. End-to-end (e2e)
 
 Tests should be denoted in two ways. First, the test file name should end in the test type. e.g. `foo_unit_test.go`. Secondly, use a build tag inside the test file.
 
