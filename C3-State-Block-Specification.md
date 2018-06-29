@@ -10,7 +10,7 @@ State blocks are blocks associated with an image hash. The corresponding "chain 
   "imageHash": "{hash}",
   "prevDiffHash": "{hash"}, // hash of the diff of Sn to the previous state (Sn-1)
   "genesisDiffHash": "{hash}", // hash of the diff of Sn to the genesis state (S0)
-  "checkSum": "{hash}", // hash of Sn
+  "stateHash": "{hash}", // hash of Sn
   "nonce": "0x1" // random integer to satisfy the difficulty
   "blockHash": "{hash}"
 }
