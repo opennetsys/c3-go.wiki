@@ -4,6 +4,7 @@ The main blockchain of C3 consists of a collection of various state blocks as we
 {
   "blockNumber": "0x0", // block numbers are zero-indexed
   "timestamp": "0x1", // unix timestamp
+  "imageHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", // note: this is the image hash of nil
   "stateBlocksHash": "{hash}" // merkle tree root hash of the state blocks included in this block
   "prevBlockHash": "{hash}",
   "nonce": "0x1",
