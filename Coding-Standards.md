@@ -39,7 +39,7 @@ package foobar
 import "pkg/foo"
 
 type Props struct {
-    FooService: foo.Interface
+    FooService foo.Interface
 }
 
 type Service struct {
