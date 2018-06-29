@@ -8,6 +8,7 @@ The main blockchain of C3 consists of a collection of various state blocks as we
   "stateBlocksHash": "{hash}" // merkle tree root hash of the state blocks included in this block
   "prevBlockHash": "{hash}",
   "nonce": "0x1",
+  "difficulty": "0x4",
   "blockHash": "{hash}"
 }
 ```
