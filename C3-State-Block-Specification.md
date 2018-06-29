@@ -33,7 +33,7 @@ func (b Block) CID() (*cid.Cid, error) {
 		ImageHash string
 	}{
 		AttributedName: b.props.AttributeValue, // e.g. TxsHash: b.props.TxsHash,
-		ImageHash:   b.props.ImageHash,
+		ImageHash:      b.props.ImageHash,
 	}, mh.SHA2_256, -1)
 	if err != nil {
 		return nil, err
