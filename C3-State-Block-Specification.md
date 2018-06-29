@@ -28,8 +28,11 @@ You'll note that we only include the hashes for data including the tx's, state, 
 
 ```go
 func (b Block) CID() (*cid.Cid, error) {
-	nd, err := cbor.WrapObject(cidObj{
-		attributedName: attributeValue, // e.g. TxsHash: "hash",
+	nd, err := cbor.WrapObject(struct{
+		AttributeName string
+		ImageHash string
+	}{
+		AttributedName: b.props.AttributeValue, // e.g. TxsHash: b.props.TxsHash,
 		ImageHash:   b.props.ImageHash,
 	}, mh.SHA2_256, -1)
 	if err != nil {
