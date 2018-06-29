@@ -30,9 +30,31 @@ You'll note that we only include the hashes for data including the tx's, state, 
 func (b Block) CID() (*cid.Cid, error) {
 	nd, err := cbor.WrapObject(struct{
 		AttributeName string
+		BlockNumber: string
 		ImageHash string
 	}{
-		AttributedName: b.props.AttributeValue, // e.g. TxsHash: b.props.TxsHash,
+		AttributedName: "txsHash",
+		BlockNumber:    "0x0",
+		ImageHash:      b.props.ImageHash,
+	}, mh.SHA2_256, -1)
+	if err != nil {
+		return nil, err
+	}
+
+	return nd.Cid(), nil
+}
+```
+
+This is useful because a system for retrieving information can be systematized. For example, the block transactions was , above. Below, an example of a block query is given.
+```go
+func (b Block) CID() (*cid.Cid, error) {
+	nd, err := cbor.WrapObject(struct{
+		AttributeName string
+		BlockNumber string
+		ImageHash string
+	}{
+		AttributedName: "txsHash",
+		BlockNumber:    "0x0"
 		ImageHash:      b.props.ImageHash,
 	}, mh.SHA2_256, -1)
 	if err != nil {
