@@ -1,6 +1,8 @@
 ## Package Implementation
 All packages should define an interface and at least one implementation of that interface. Types should be in a separate file or optionally a subdirectory.
 
+All service properties should be private and all interfaces should include a `function (s Service) Props() Props { return s.props }` method that returns the service's properties.
+
 ```
 project
 │   README.md
@@ -40,6 +42,13 @@ type Props struct {
     FooService: foo.Interface
 }
 
+type Service struct {
+    props Props
+}
+
+function (s Service) Props() Props {
+    return s.props
+}
 ...
 ```
 
