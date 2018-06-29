@@ -4,12 +4,14 @@ State blocks are blocks associated with an image hash. The corresponding "chain 
 
 ```javascript
 {
-  "blockNumber": 0, // blocks are zero-indexed
-  "blockTime": 1530210797, // unix timestamp
+  "blockNumber": "0x0", // blocks are zero-indexed
+  "blockTime": "0x1", // unix timestamp
   "txsHash": "{hash}", // merkle tree root of the transactions applied to current state (Sn)
+  "imageHash": "{hash}",
   "prevDiffHash": "{hash"}, // hash of the diff of Sn to the previous state (Sn-1)
   "genesisDiffHash": "{hash}", // hash of the diff of Sn to the genesis state (S0)
   "checkSum": "{hash}", // hash of Sn
-  "nonce": 42 // random integer to satisfy the difficulty
+  "nonce": "0x1" // random integer to satisfy the difficulty
+  "blockHash": "{hash}"
 }
 ```
