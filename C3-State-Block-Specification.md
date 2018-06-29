@@ -22,7 +22,7 @@ State blocks are blocks associated with an image hash. The corresponding "chain 
 ~~2. Include "currentState" on the header block only. The current state won't be included in the blockHash calculation (but the hash of the current state will). The spec further will allow currentState for non-header blocks to be discarded by miners.~~
 
 ### Data storage
-You'll note that we only include the hashes for data including the tx's, state, state diffs, etc. This is because the data themselves will be stored in the storage layer (IPFS et al)of the blockchain. The CID for the data will be constructed via a helper package using the following spec:
+You'll note that we only include the hashes for data including the tx's, state, state diffs, etc. This is because the data themselves will be stored in the storage layer (IPFS et al) of the blockchain. The CID for the data will be constructed via a helper package using the following spec:
 
 ```go
 func (b Block) CID() (*cid.Cid, error) {
