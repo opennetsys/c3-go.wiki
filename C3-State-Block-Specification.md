@@ -43,7 +43,7 @@ func (b Block) CID() (*cid.Cid, error) {
 }
 ```
 
-This is useful because a system for retrieving information can be systematized. For example, the block transactions was , above. Below, an example of a block query is given.
+This is useful because a system for retrieving information can be systematized. For example, an example of fetching the block transactions was given above. Below, an example of fetching a block is given.
 ```go
 func (b Block) CID() (*cid.Cid, error) {
 	nd, err := cbor.WrapObject(struct{
