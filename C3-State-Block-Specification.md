@@ -22,3 +22,20 @@ This is included so it is easy and fast to generate the current state. However, 
 
 1. Only include the prevDiffHash and require users to walk the chain in order to calculate the current state. This, however, will be slow.
 2. Include "currentState" on the header block only. The current state won't be included in the blockHash calculation (but the hash of the current state will). The spec further will allow currentState for non-header blocks to be discarded by miners.
+
+### Data storage
+You'll note that we only include the hashes for data including the tx's, state, state diffs, etc. This is because the data themselves will be stored in the storage layer (IPFS et al)of the blockchain. The CID for the data will be constructed via a helper package using the following spec:
+
+```go
+func (b Block) CID() (*cid.Cid, error) {
+	nd, err := cbor.WrapObject(cidObj{
+		attributedName: attributeValue, // e.g. TxsHash: "hash",
+		ImageHash:   b.props.ImageHash,
+	}, mh.SHA2_256, -1)
+	if err != nil {
+		return nil, err
+	}
+
+	return nd.Cid(), nil
+}
+```
