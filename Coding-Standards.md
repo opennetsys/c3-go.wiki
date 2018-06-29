@@ -38,14 +38,24 @@ package foobar
 
 import "pkg/foo"
 
+// Props are passed to the New function
 type Props struct {
     FooService foo.Interface
 }
 
+// Service implements the package interface
 type Service struct {
     props Props
 }
 
+// New returns a new service
+func New(props Props) *Service {
+    return &Service{
+        props: props,
+    }
+}
+
+// Props returns the service's props
 function (s Service) Props() Props {
     return s.props
 }
