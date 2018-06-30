@@ -77,8 +77,7 @@ Example success response
   "method": "c3_invokeMethod",
   "params": [
      "myMethodName",
-     "arg1",
-     "arg2"
+     "{payload}"
   ]
 }
 ```
