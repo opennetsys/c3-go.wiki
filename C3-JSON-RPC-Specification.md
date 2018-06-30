@@ -21,25 +21,6 @@ Example success response
   "result": "pong"
 }
 ```
-## Ping
-
-```json
-{
-  "jsonrpc": "2.0",
-  "id": 1,
-  "method": "c3_ping"
-}
-```
-
-Example success response
-
-```json
-{
-  "jsonrpc": "2.0",
-  "id": 1,
-  "result": "pong"
-}
-```
 
 ## Broadcast Transaction
 
