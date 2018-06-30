@@ -21,18 +21,58 @@ Example success response
   "result": "pong"
 }
 ```
-
-
-
-## Deploy Image
+## Ping
 
 ```json
 {
   "jsonrpc": "2.0",
   "id": 1,
-  "method": "c3_deployImage",
+  "method": "c3_ping"
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "pong"
+}
+```
+
+## Broadcast Transaction
+
+```javascript
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_broadcastTransaction",
   "params": [
-     "{imageHash}"
+     "transaction": [2, 47, 244, 0, ..., 8] // serialized transaction
+  ]
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "ok"
+}
+```
+
+## Broadcast Block
+
+```javascript
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_broadcastBlock",
+  "params": [
+     "block": [2, 47, 244, 0, ..., 8] // serialized main block
   ]
 }
 ```
