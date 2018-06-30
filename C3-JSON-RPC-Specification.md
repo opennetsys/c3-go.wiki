@@ -30,7 +30,7 @@ Example success response
   "id": 1,
   "method": "c3_broadcastTransaction",
   "params": [
-     "transaction": [2, 47, 244, 0, ..., 8] // serialized transaction
+     "serializedTransactionHex": "{hex bytes}" // hex encoded serialized transaction
   ]
 }
 ```
@@ -53,7 +53,7 @@ Example success response
   "id": 1,
   "method": "c3_broadcastBlock",
   "params": [
-     "block": [2, 47, 244, 0, ..., 8] // serialized main block
+     "serializedBlockHex": "{hex bytes}" // hex encoded serialized main block
   ]
 }
 ```
