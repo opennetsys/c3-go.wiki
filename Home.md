@@ -1,4 +1,3 @@
-Welcome to the c3 wiki!
+<h1 align="center">Welcome to the C3 wiki!</h1>
 
-<p align="center"><img src="https://c3labs.io/images/c3-logo-cube.png" alt="logo" /></div>
-<p align="center"><img src="https://c3labs.io/images/c3-labs-text.png" alt="C3 Labs" /></div>
+<p align="center"><img src="https://user-images.githubusercontent.com/168240/42129996-3bd8e646-7c8a-11e8-940d-89cea5ef87b8.png" width="200" alt="logo" /></div>
