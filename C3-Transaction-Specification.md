@@ -7,7 +7,7 @@ A transaction in c3 consists of an image hash upon which to apply the transactio
   "imageHash": "{hash}",
   "method": "{string}",
   "payload": "{obj}",
-  "from": "{publicAddress}", // the public address of the sender
+  "from": "{publicAddress}", // the hexEncoded public key bytes
   "sig": {
     "r": "{hexString}",
     "s": "{hexString}",
