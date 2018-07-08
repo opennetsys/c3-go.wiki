@@ -122,17 +122,17 @@ package foobar
 
 import "pkg/foo"
 
-// Config is the configuration settings for the package instance
+// Config is the configuration settings for the package constructor.
 type Config struct {
     Foo foo.Foo
 }
 
-// Service implements the package interface
+// Foobar is the structure that holds information regarding the instance.
 type Foobar struct {
     mystore foo.MyStore
 }
 
-// NewFoobar returns a foobar instance
+// NewFoobar returns a new foobar instance.
 func NewFoobar(config *Config) *Foobar {
     f := foo.NewFoo()
     return &Service{
@@ -140,7 +140,7 @@ func NewFoobar(config *Config) *Foobar {
     }
 }
 
-// MyStore returns mystore
+// MyStore returns the mystore instance.
 function (foobar *Foobar) MyStore() {
     return foobar.myStore
 }
