@@ -79,3 +79,70 @@ func TestFooBar(t *testing.T) {
 ```
 
 Each category of test can then be run as such: `$ go test -tags=unit`
+
+
+
+---
+
+**Note to Adam:**
+
+**Below is another pattern to consider. This pattern is more commonly seen in Go projects (e.g. Docker, IPFS).**
+
+## Package Implementation
+
+```
+project
+│   README.md
+│   main.go    
+│
+└───pkg
+│   │
+│   └───foo
+│   │   │   foo_test.go
+│   │   │   foo.go
+│   │
+│   └───bar
+│       │   bar.go
+│       │
+│       └───types
+│       │   │   types.go
+│       │ 
+│       └───qux
+│       │   │   qux.go
+│       │ 
+│       └───baz
+│           │   baz.go
+│   
+└───cmd
+    ...
+```
+
+```go
+package foobar
+
+import "pkg/foo"
+
+// Config is the configuration settings for the package instance
+type Config struct {
+    Foo foo.Foo
+}
+
+// Service implements the package interface
+type Foobar struct {
+    mystore foo.MyStore
+}
+
+// NewFoobar returns a foobar instance
+func NewFoobar(config *Config) *Foobar {
+    f := foo.NewFoo()
+    return &Service{
+        myStore: f.MyStore,
+    }
+}
+
+// MyStore returns mystore
+function (foobar *Foobar) MyStore() {
+    return foobar.myStore
+}
+...
+```
