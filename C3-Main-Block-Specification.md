@@ -10,6 +10,11 @@ The main blockchain of C3 consists of a collection of various state blocks as we
   "stateBlockHashes": ["{stateBlockHash1}", "{stateBlockHash2}", ..., "{stateBlockHashN}"],
   "prevBlockHash": "{hash}",
   "nonce": "0x1",
-  "difficulty": "0x4"
+  "difficulty": "0x4",
+  "minerAddress": "{publicAddress}", // the hexEncoded public key bytes of the miner
+  "sig": {
+    "r": "{hexString}",
+    "s": "{hexString}",
+  }
 }
 ```
