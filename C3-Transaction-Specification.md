@@ -3,6 +3,7 @@ A transaction in c3 consists of an image hash upon which to apply the transactio
 
 ```javascript
 {
+  "txHash": "{hash}",
   "imageHash": "{hash}",
   "method": "{string}",
   "payload": "{obj}",
