@@ -11,6 +11,6 @@ A transaction in c3 consists of an image hash upon which to apply the transactio
   "sig": {
     "r": "{hexString}",
     "s": "{hexString}",
-  } // signed concatenated bytes array of []byte(imageHash | method | payload::string | from) using the sender's private key
+  }
 }
 ```
