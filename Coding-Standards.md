@@ -88,6 +88,10 @@ Each category of test can then be run as such: `$ go test -tags=unit`
 
 **Below is another pattern to consider. This pattern is more commonly seen in Go projects (e.g. Docker, IPFS).**
 
+**Response to Miguel:**
+
+**I'm fine with just, just so long as `Foo foo.Foo` and/or `mystore foo.MyStore` are interfaces so the package can be unit tested**
+
 ## Package Implementation
 
 ```
