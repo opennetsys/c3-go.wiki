@@ -9,7 +9,7 @@ State blocks are blocks associated with an image hash. The corresponding "chain 
   "blockTime": "0x1", // unix timestamp
   "txsMerkleHash": "{hash}", // merkle tree root of the transactions applied to current state (Sn)
   "imageHash": "{hash}",
-  "statePrevDiffHash": "{hash"}, // hash of the diff of Sn to the previous state (Sn-1)
+  "statePrevDiffHash": "{hash}", // hash of the diff of Sn to the previous state (Sn-1)
   "stateHash": "{hash}" // hash of Sn
 }
 ```
