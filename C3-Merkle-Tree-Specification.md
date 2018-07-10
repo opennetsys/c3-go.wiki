@@ -5,7 +5,7 @@ A merkle tree of hashes. For example, the state blocks merkle tree. The state bl
 ```javascript
 {
   "merkleRootHash": "{hash}",
-  "type": "statechainBlocks || mainchainBlocks || transactions || diffs || merkleTrees" // one of
+  "kind": "statechainBlocks || mainchainBlocks || transactions || diffs || merkleTrees" // one of
   "hashes": [
     "{hash1}",
     "{hash2}",
