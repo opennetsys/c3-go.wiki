@@ -14,6 +14,6 @@ The main blockchain of C3 consists of a collection of various state blocks as we
   "sig": {
     "r": "{hexString}",
     "s": "{hexString}",
-  }
+  } // sig is the signed blockHash; signed with the miner's private key
 }
 ```
