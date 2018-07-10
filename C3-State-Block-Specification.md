@@ -9,6 +9,7 @@ State blocks are blocks associated with an image hash. The corresponding "chain 
   "blockTime": "0x1", // unix timestamp
   "txHash": "{hash}", // hash of the transaction that was applied to current the previous state (Sn-1)
   "imageHash": "{hash}",
+  "prevBlockHash": "{hash}",
   "statePrevDiffHash": "{hash}", // hash of the diff of Sn to the previous state (Sn-1)
   "stateHash": "{hash}" // hash of Sn
 }
