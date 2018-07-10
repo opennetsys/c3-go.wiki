@@ -11,6 +11,6 @@ A transaction in c3 consists of an image hash upon which to apply the transactio
   "sig": {
     "r": "{hexString}",
     "s": "{hexString}",
-  }
+  } // sig is the signed tx hash; signed with the sender's private key
 }
 ```
