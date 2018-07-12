@@ -183,12 +183,12 @@ Example success response
 }
 ```
 
-## Head Block Hash
+## Head Block
 ```json
 {
   "jsonrpc": "2.0",
   "id": 1,
-  "method": "c3_headBlockHash"
+  "method": "c3_headBlock"
 }
 ```
 
@@ -198,7 +198,7 @@ Example success response
 {
   "jsonrpc": "2.0",
   "id": 1,
-  "result": "{hash}"
+  "result": "[bytes...]"
 }
 ```
 
