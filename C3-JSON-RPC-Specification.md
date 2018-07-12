@@ -183,6 +183,25 @@ Example success response
 }
 ```
 
+## Head Block
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "c3_headBlockHash"
+}
+```
+
+Example success response
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "{hash}"
+}
+```
+
 ## Fetch State Blocks For Image
 ```javascript
 {
