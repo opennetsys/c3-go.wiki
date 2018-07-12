@@ -183,7 +183,7 @@ Example success response
 }
 ```
 
-## Head Block
+## Head Block Hash
 ```json
 {
   "jsonrpc": "2.0",
