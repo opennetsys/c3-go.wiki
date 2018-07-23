@@ -150,3 +150,6 @@ function (foobar *Foobar) MyStore() {
 }
 ...
 ```
+
+## Naming Conventions
+Projects are named as follows: `<project>-<library>-<language>` and examples are `<project>-<library>-<language>-example-<example_name>` per [this issue](https://github.com/c3systems/c3-sdk-go/issues/1).
